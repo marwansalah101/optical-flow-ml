@@ -1,2 +1,10 @@
 /cache/
 /config/development/
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# downloaded ground truth
+gt.zip
+other-gt-flow/
